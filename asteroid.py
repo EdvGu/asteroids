@@ -22,8 +22,8 @@ class Asteroid(CircleShape):
         else:
             log_event("asteroid_split")
             angle = random.uniform(20, 50)
-            vel1 = sel.velocity.rotate(angle)
-            vel2 = sel.velocity.rotate(angle*-1)
+            vel1 = self.velocity.rotate(angle)
+            vel2 = self.velocity.rotate(angle*-1)
             new_radius = self.radius - ASTEROID_MIN_RADIUS
             
             asteroid1 = Asteroid(self.position.x, self.position.y, new_radius)
